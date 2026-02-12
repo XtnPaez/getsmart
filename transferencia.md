@@ -1,116 +1,151 @@
-PLAN DE TRANSFERENCIA OPERATIVA SIG
-Proyecto GETSMART
-Período inicial: Febrero 2026
+# PLAN DE TRANSFERENCIA OPERATIVA SIG  
+Proyecto GETSMART  
+Período inicial: Febrero 2026  
 Carga horaria: 4 horas semanales (2 encuentros de 2 hs)
 
-OBJETIVO
+---
 
-Transferir la ejecución operativa de los pedidos SIG garantizando continuidad,
-coherencia técnica y trazabilidad.
+## Objetivo
 
-La validación técnica, el diseño SIG y el ETL no forman parte de la transferencia.
+Transferir la ejecución operativa de los pedidos SIG al nuevo agente, garantizando:
 
---------------------------------------------------
+- continuidad productiva  
+- aplicación consistente de criterios técnicos  
+- reducción de carga operativa directa  
+- trazabilidad de pedidos y entregas  
 
-SEMANA 1
+La validación técnica, el diseño de la base SIG y los procesos ETL permanecen fuera del alcance de la transferencia.
 
-Lunes 9 de febrero 2026 — Clase 1 (Realizada)
+---
 
-[X] Instalación QGIS
-[X] Conexión Postgres
-[X] Carga capas PostGIS
-[X] Simbología básica
-[X] Exportación qgis2web
+## Cronograma de Transferencia
 
-Viernes 13 de febrero 2026 — Clase 2
+### Semana 1
 
-[ ] Interpretar pedidos
-[ ] Buscar capas
-[ ] Aplicar estilos
-[ ] Guardar proyecto QGIS
-[ ] Exportar productos
-[ ] Introducción planilla
+**Lunes 9 de febrero 2026 — Clase 1 (Realizada)**
 
---------------------------------------------------
+- [x] Instalación y verificación de entorno QGIS  
+- [x] Configuración de conexión a Postgres  
+- [x] Carga de capas PostGIS  
+- [x] Aplicación básica de simbología  
+- [x] Exportación simple con qgis2web  
 
-SEMANA 2
+Estado: Base técnica operativa instalada.
 
-[ ] Pedidos estándar
-[ ] Estilos institucionales
-[ ] Carpetas compartidas
-[ ] Planilla autónoma
-[ ] Respuesta al solicitante
+---
 
---------------------------------------------------
+**Viernes 13 de febrero 2026 — Clase 2**
 
-SEMANA 3
+- [ ] Interpretación estructurada de pedidos reales  
+- [ ] Identificación de capas necesarias en Postgres  
+- [ ] Aplicación de manual de estilos  
+- [ ] Guardado estandarizado de proyecto QGIS  
+- [ ] Exportación supervisada (web / imagen / PDF)  
+- [ ] Introducción a planilla de seguimiento  
 
-[ ] Pedido completo
-[ ] Consultas puntuales
-[ ] Capas correctas
-[ ] Control visual
-[ ] Registro estados
+Resultado esperado: ejecución guiada de pedido completo.
 
---------------------------------------------------
+---
 
-SEMANA 4
+### Semana 2
 
-[ ] Autonomía operativa
-[ ] Calidad visual
-[ ] Entregas ordenadas
-[ ] Planilla actualizada
-[ ] Tiempos estables
+- [ ] Resolución de pedidos estándar con mínima asistencia  
+- [ ] Aplicación consistente de estilos institucionales  
+- [ ] Organización correcta de carpetas compartidas  
+- [ ] Registro autónomo en planilla de seguimiento  
+- [ ] Respuesta formal al solicitante con rutas de entrega  
 
---------------------------------------------------
+Resultado esperado: autonomía operativa inicial.
 
-PROCEDIMIENTO
+---
 
-Recepción:
-[ ] Registrar pedido
-[ ] Analizar
-[ ] Identificar variables
-[ ] Consultar dudas
+### Semana 3
 
-Producción:
-[ ] Conectar Postgres
-[ ] Cargar capas
-[ ] Verificar SRID
-[ ] Aplicar estilos
-[ ] Guardar proyecto
+- [ ] Ejecución completa de pedido de punta a punta  
+- [ ] Consulta solo ante ambigüedades técnicas  
+- [ ] Correcta elección de capas en Postgres  
+- [ ] Control básico de coherencia visual y geográfica  
+- [ ] Registro consistente de estados  
 
-Mapa web:
-[ ] Exportar qgis2web
-[ ] Probar local
-[ ] Guardar carpeta
+Resultado esperado: operación regular.
 
-Imagen / PDF:
-[ ] Exportar
-[ ] Verificar
-[ ] Guardar carpeta
+---
 
-Entrega:
-[ ] Responder solicitante
-[ ] Enviar ruta
-[ ] Actualizar estado
+### Semana 4
 
---------------------------------------------------
+- [ ] Gestión autónoma de pedidos habituales  
+- [ ] Cumplimiento de estándares de calidad visual  
+- [ ] Entregas ordenadas y documentadas  
+- [ ] Actualización permanente de planilla  
+- [ ] Tiempos de respuesta estables  
 
-PLANILLA MINIMA
+Resultado esperado: transferencia consolidada.
 
-[ ] ID
-[ ] Fecha ingreso
-[ ] Solicitante
-[ ] Descripción
-[ ] Tipo producto
-[ ] Estado
-[ ] Fecha entrega
+---
 
---------------------------------------------------
+## Procedimiento Operativo Transferido
 
-META GLOBAL
+### Recepción e interpretación
 
-[ ] Autonomía operativa
-[ ] Coherencia SIG
-[ ] Pedidos registrados
-[ ] Entregas trazables
-[ ] Menor carga directa del referente
+- [ ] Registrar pedido en planilla  
+- [ ] Analizar tipo de producto requerido  
+- [ ] Identificar área y variables  
+- [ ] Consultar ante dudas antes de avanzar  
+
+---
+
+### Producción en QGIS
+
+- [ ] Conectar a Postgres  
+- [ ] Localizar capas correctas  
+- [ ] Verificar sistema de referencia  
+- [ ] Aplicar estilos según manual  
+- [ ] Guardar proyecto con nomenclatura estándar  
+
+---
+
+### Generación de producto
+
+**Mapa web**
+
+- [ ] Exportar con qgis2web  
+- [ ] Verificar funcionamiento local  
+- [ ] Alojar en carpeta compartida  
+
+**Imagen / PDF**
+
+- [ ] Exportar desde compositor  
+- [ ] Verificar legibilidad  
+- [ ] Alojar en carpeta compartida  
+
+---
+
+### Entrega
+
+- [ ] Responder al solicitante  
+- [ ] Incluir ruta completa del producto  
+- [ ] Actualizar estado en planilla  
+
+---
+
+## Planilla de Seguimiento (estructura mínima)
+
+- [ ] ID Pedido  
+- [ ] Fecha ingreso  
+- [ ] Solicitante  
+- [ ] Descripción  
+- [ ] Tipo de producto  
+- [ ] Estado (recibido / en proceso / entregado / rechazado)  
+- [ ] Fecha de entrega  
+
+---
+
+## Meta Global
+
+Al finalizar el primer mes:
+
+- [ ] El agente ejecuta pedidos estándar de forma autónoma  
+- [ ] Se mantiene coherencia técnica en productos  
+- [ ] Todos los pedidos quedan registrados  
+- [ ] Las entregas son trazables  
+- [ ] Se reduce la intervención operativa directa  
