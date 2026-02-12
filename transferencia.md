@@ -7,7 +7,7 @@ Carga horaria: 4 horas semanales (2 encuentros de 2 hs)
 
 ## Objetivo
 
-Transferir la ejecución operativa de los pedidos SIG al nuevo agente, garantizando:
+Transferir la ejecución operativa de los pedidos SIG, garantizando:
 
 - continuidad productiva  
 - aplicación consistente de criterios técnicos  
@@ -96,9 +96,9 @@ Resultado esperado: transferencia consolidada.
 
 ### Producción en QGIS
 
-- [ ] Conectar a Postgres  
+- [x] Conectar a Postgres  
 - [ ] Localizar capas correctas  
-- [ ] Verificar sistema de referencia  
+- [x] Verificar sistema de referencia  
 - [ ] Aplicar estilos según manual  
 - [ ] Guardar proyecto con nomenclatura estándar  
 
@@ -108,8 +108,8 @@ Resultado esperado: transferencia consolidada.
 
 **Mapa web**
 
-- [ ] Exportar con qgis2web  
-- [ ] Verificar funcionamiento local  
+- [x] Exportar con qgis2web  
+- [x] Verificar funcionamiento local  
 - [ ] Alojar en carpeta compartida  
 
 **Imagen / PDF**
